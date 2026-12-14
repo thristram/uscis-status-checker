@@ -1,0 +1,46 @@
+name: Sync Visa Bulletins to R2
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Validate changes without publishing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bulletin-r2-publisher
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run offline publisher checks
+        run: python3 scripts/check-bulletin-publisher.py
+      - name: Install R2 SDK
+        run: python3 -m pip install boto3==1.35.99
+      - name: Validate and sync public data
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_PUBLIC_BUCKET: ${{ vars.R2_PUBLIC_BUCKET || 'uscis-status-checker' }}
+          R2_PUBLIC_URL: ${{ vars.R2_PUBLIC_URL || 'https://pub-5d9874c5e6e04631bca5e28e46013887.r2.dev' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          args=()
+          if [ "$DRY_RUN" != 'true' ]; then args+=(--publish); fi
+          python3 scripts/sync-bulletins.py --bucket "$R2_PUBLIC_BUCKET" --public-url "$R2_PUBLIC_URL" "${args[@]}"

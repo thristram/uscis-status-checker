@@ -1,0 +1,12 @@
+[
+  {
+    "AllowedOrigins": [
+      "https://uscis-tracker-design.thristram.chatgpt.site",
+      "http://127.0.0.1:8765"
+    ],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": ["If-None-Match"],
+    "ExposeHeaders": ["ETag", "Cache-Control", "CF-Cache-Status"],
+    "MaxAgeSeconds": 3600
+  }
+]

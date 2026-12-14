@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0446BA4925D7E8C514FE64A0 /* USCISTracker/Domain/PortalFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05EA4FBE83236B268662EF61 /* USCISTracker/Domain/PortalFlow.swift */; };
+		1088B45BF279627BE1815A6B /* Shared/CaseCardContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09F51B34906487629D9BBC9 /* Shared/CaseCardContent.swift */; };
+		12E36B61B0687FADEE3A3D85 /* USCISTracker/Infrastructure/Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F65F517C957B29B2B5782DD /* USCISTracker/Infrastructure/Stores.swift */; };
+		13A26A6FAE76A48AD34427D3 /* USCISTracker/Features/Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F3368D386C345A886A6364 /* USCISTracker/Features/Profile.swift */; };
+		13E19307B59D9BE4EDBA8A89 /* USCISTracker/Features/CaseDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81913B96F45412721025377E /* USCISTracker/Features/CaseDetail.swift */; };
+		1DB39BAD5A84D78E3246781A /* Shared/WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF191C964BA9AF22E6C4AD15 /* Shared/WidgetSnapshot.swift */; };
+		2140FFAE3E52BF0BD2494351 /* USCISTracker/Domain/CaseOrdering.swift in Sources */ = {isa = PBXBuildFile; fileRef = 162010B51A9EC1ADF550979E /* USCISTracker/Domain/CaseOrdering.swift */; };
+		23B9EE64ACFE5BAE97F19C3C /* USCISTracker/Features/SnapshotLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FBD8369805088A15E554FC /* USCISTracker/Features/SnapshotLabel.swift */; };
+		2E40084B2E19DCB9D0712F88 /* USCISTracker/Features/Cases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0D2B073F8DE6659618841D /* USCISTracker/Features/Cases.swift */; };
+		36DA21B0403A5F3E4A0E3272 /* USCISTracker/Infrastructure/HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4B4C0C17D5C0DDE7A2717F /* USCISTracker/Infrastructure/HTTPClient.swift */; };
+		3C521CD6EFD1FECE2D97EF9A /* USCISTracker/Features/Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6EED001DE0998C836D4272A /* USCISTracker/Features/Settings.swift */; };
+		3DB074AA88309A6AD0D88500 /* Shared/WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF191C964BA9AF22E6C4AD15 /* Shared/WidgetSnapshot.swift */; };
+		4019FF63EF4666FF11E4ACAF /* USCISTracker/Resources/zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = CC9BAE3A9F1199CED5032D16 /* USCISTracker/Resources/zh-Hans.lproj */; };
+		472B15C2B5B5F6A1243D0D2F /* WidgetExtension/CaseWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD6144AD84012F0B672D2171 /* WidgetExtension/CaseWidgets.swift */; };
+		534ADFBB67BC27E398BD42BE /* USCISTracker/Domain/Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C193621F488FA9ED17A57EC6 /* USCISTracker/Domain/Models.swift */; };
+		5F08731B967E0C5294B13D7A /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0853F11FE01EAE563756943 /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift */; };
+		6135C4AE4E44A2497504B4BB /* USCISTracker/Features/Bulletin.swift in Sources */ = {isa = PBXBuildFile; fileRef = B375F2BB1C8DF6479EAFF5A7 /* USCISTracker/Features/Bulletin.swift */; };
+		621911355571934D1A381CEF /* USCISTracker/Domain/OfficialBulletinParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5CA35343EA8DF2973334F9 /* USCISTracker/Domain/OfficialBulletinParser.swift */; };
+		72B5E6459E7976492DA14E20 /* USCISTracker/Features/DesignComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB22F36B07EA18E7AFCB250A /* USCISTracker/Features/DesignComponents.swift */; };
+		7365500616BC3315C7028AA1 /* USCISTracker/Features/AccountSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64A0BD1942DD5D81BD1EBF3D /* USCISTracker/Features/AccountSession.swift */; };
+		7D6931C6D055DC18D74ECA3F /* USCISTracker/Domain/CasePresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1678981B38D96F048A19F4A3 /* USCISTracker/Domain/CasePresentation.swift */; };
+		7EB4B07948DB1C36482183C9 /* Tests/UIInspection/InspectionBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00D41EC408B72FFA3898B617 /* Tests/UIInspection/InspectionBootstrap.swift */; };
+		831AF687BFDC524A9B2744EA /* USCISTracker/Infrastructure/BulletinRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54C5981035224A05D382F4F0 /* USCISTracker/Infrastructure/BulletinRepository.swift */; };
+		8428E7D52CA88785C06824C5 /* USCISTracker/App/USCISTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F5A2438E233AD00A195CFAD /* USCISTracker/App/USCISTrackerApp.swift */; };
+		92A6FD80F59990FBAF1A606A /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48EF5DF52A0C49C3B47217AA /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift */; };
+		95656A6343DBEB8386BE404D /* USCISTracker/Features/Priority.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497EE5C51586EA02CD32F22E /* USCISTracker/Features/Priority.swift */; };
+		9EC047756E38F20220A13B68 /* USCISTracker/Resources/en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 6791A850A1609F8F752FA742 /* USCISTracker/Resources/en.lproj */; };
+		A73D98C87736ACBAAD892FAF /* USCISTracker/Features/BulletinVerification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F89084AAE3F5DD12FB3A1A9 /* USCISTracker/Features/BulletinVerification.swift */; };
+		A86AE2A08A10FD8BD0404166 /* USCISTracker/Domain/USCISCodebook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE657E366FE082CBE176839 /* USCISTracker/Domain/USCISCodebook.swift */; };
+		BB83C181A922A6284E1C9FE5 /* USCISTracker/Features/Root.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDF89AF72AF8BE03026AFD4 /* USCISTracker/Features/Root.swift */; };
+		CD51B2F21A4FF748988A94B0 /* USCISTracker/Domain/CaseWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCFC0A8A07065AEF3536D947 /* USCISTracker/Domain/CaseWorkspace.swift */; };
+		D4FAAAFCC3C6961AB2B22D7E /* CaseWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D1FC3980C62A8D20F6C0FFF0 /* CaseWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D6D0BF444E325C608AEA9E19 /* USCISTracker/Infrastructure/WidgetPublisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2DB8410C34FF3CA35C40F92 /* USCISTracker/Infrastructure/WidgetPublisher.swift */; };
+		D9A851EA6FA361BD538EC480 /* USCISTracker/Domain/PriorityAssessment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761848A9BCB429B53F4D55E4 /* USCISTracker/Domain/PriorityAssessment.swift */; };
+		DA00F0E430058B69D0F7CD26 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0FB50A4C4D2B5927349C708 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift */; };
+		DCE9E4481A4B41C269DD550E /* USCISTracker/Features/CaseComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C83AB8693E118B6D104654 /* USCISTracker/Features/CaseComponents.swift */; };
+		E1793A65708F92A45B6095F0 /* Shared/CaseCardContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09F51B34906487629D9BBC9 /* Shared/CaseCardContent.swift */; };
+		E4A0138D59AEAA0B6071A738 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4203E05F273095B9FFA87450 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift */; };
+		F8B8CE569D6C7EE50520EC64 /* USCISTracker/Infrastructure/PortalScripts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16AE2B98FC736DCB1232E9A8 /* USCISTracker/Infrastructure/PortalScripts.swift */; };
+		FC85431D30C389E200F0FF72 /* USCISTracker/Resources/en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 6791A850A1609F8F752FA742 /* USCISTracker/Resources/en.lproj */; };
+		FC85431E30C389E200F0FF72 /* USCISTracker/Resources/zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = CC9BAE3A9F1199CED5032D16 /* USCISTracker/Resources/zh-Hans.lproj */; };
+		FC85431F30C389E200F0FF72 /* USCISTracker/App/USCISTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F5A2438E233AD00A195CFAD /* USCISTracker/App/USCISTrackerApp.swift */; };
+		FC85432030C389E200F0FF72 /* USCISTracker/Domain/CaseOrdering.swift in Sources */ = {isa = PBXBuildFile; fileRef = 162010B51A9EC1ADF550979E /* USCISTracker/Domain/CaseOrdering.swift */; };
+		FC85432130C389E200F0FF72 /* USCISTracker/Domain/CasePresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1678981B38D96F048A19F4A3 /* USCISTracker/Domain/CasePresentation.swift */; };
+		FC85432230C389E200F0FF72 /* USCISTracker/Domain/CaseWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCFC0A8A07065AEF3536D947 /* USCISTracker/Domain/CaseWorkspace.swift */; };
+		FC85432330C389E200F0FF72 /* USCISTracker/Domain/Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = C193621F488FA9ED17A57EC6 /* USCISTracker/Domain/Models.swift */; };
+		FC85432430C389E200F0FF72 /* USCISTracker/Domain/OfficialBulletinParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5CA35343EA8DF2973334F9 /* USCISTracker/Domain/OfficialBulletinParser.swift */; };
+		FC85432530C389E200F0FF72 /* USCISTracker/Domain/PortalFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05EA4FBE83236B268662EF61 /* USCISTracker/Domain/PortalFlow.swift */; };
+		FC85432630C389E200F0FF72 /* USCISTracker/Domain/PriorityAssessment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761848A9BCB429B53F4D55E4 /* USCISTracker/Domain/PriorityAssessment.swift */; };
+		FC85432730C389E200F0FF72 /* USCISTracker/Domain/USCISCodebook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE657E366FE082CBE176839 /* USCISTracker/Domain/USCISCodebook.swift */; };
+		FC85432830C389E200F0FF72 /* USCISTracker/Features/AccountSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64A0BD1942DD5D81BD1EBF3D /* USCISTracker/Features/AccountSession.swift */; };
+		FC85432930C389E200F0FF72 /* USCISTracker/Features/Bulletin.swift in Sources */ = {isa = PBXBuildFile; fileRef = B375F2BB1C8DF6479EAFF5A7 /* USCISTracker/Features/Bulletin.swift */; };
+		FC85432A30C389E200F0FF72 /* USCISTracker/Features/BulletinVerification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F89084AAE3F5DD12FB3A1A9 /* USCISTracker/Features/BulletinVerification.swift */; };
+		FC85432B30C389E200F0FF72 /* USCISTracker/Features/CaseComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20C83AB8693E118B6D104654 /* USCISTracker/Features/CaseComponents.swift */; };
+		FC85432C30C389E200F0FF72 /* USCISTracker/Features/CaseDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81913B96F45412721025377E /* USCISTracker/Features/CaseDetail.swift */; };
+		FC85432D30C389E200F0FF72 /* USCISTracker/Features/Cases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0D2B073F8DE6659618841D /* USCISTracker/Features/Cases.swift */; };
+		FC85432E30C389E200F0FF72 /* USCISTracker/Features/DesignComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB22F36B07EA18E7AFCB250A /* USCISTracker/Features/DesignComponents.swift */; };
+		FC85432F30C389E200F0FF72 /* USCISTracker/Features/Priority.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497EE5C51586EA02CD32F22E /* USCISTracker/Features/Priority.swift */; };
+		FC85433030C389E200F0FF72 /* USCISTracker/Features/Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F3368D386C345A886A6364 /* USCISTracker/Features/Profile.swift */; };
+		FC85433130C389E200F0FF72 /* USCISTracker/Features/Root.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FDF89AF72AF8BE03026AFD4 /* USCISTracker/Features/Root.swift */; };
+		FC85433230C389E200F0FF72 /* USCISTracker/Features/Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6EED001DE0998C836D4272A /* USCISTracker/Features/Settings.swift */; };
+		FC85433330C389E200F0FF72 /* USCISTracker/Features/SnapshotLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FBD8369805088A15E554FC /* USCISTracker/Features/SnapshotLabel.swift */; };
+		FC85433430C389E200F0FF72 /* USCISTracker/Infrastructure/BulletinRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54C5981035224A05D382F4F0 /* USCISTracker/Infrastructure/BulletinRepository.swift */; };
+		FC85433530C389E200F0FF72 /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0853F11FE01EAE563756943 /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift */; };
+		FC85433630C389E200F0FF72 /* USCISTracker/Infrastructure/HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C4B4C0C17D5C0DDE7A2717F /* USCISTracker/Infrastructure/HTTPClient.swift */; };
+		FC85433730C389E200F0FF72 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0FB50A4C4D2B5927349C708 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift */; };
+		FC85433830C389E200F0FF72 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4203E05F273095B9FFA87450 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift */; };
+		FC85433930C389E200F0FF72 /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48EF5DF52A0C49C3B47217AA /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift */; };
+		FC85433A30C389E200F0FF72 /* USCISTracker/Infrastructure/PortalScripts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16AE2B98FC736DCB1232E9A8 /* USCISTracker/Infrastructure/PortalScripts.swift */; };
+		FC85433B30C389E200F0FF72 /* USCISTracker/Infrastructure/Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F65F517C957B29B2B5782DD /* USCISTracker/Infrastructure/Stores.swift */; };
+		FC85433C30C389E200F0FF72 /* USCISTracker/Infrastructure/WidgetPublisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2DB8410C34FF3CA35C40F92 /* USCISTracker/Infrastructure/WidgetPublisher.swift */; };
+		FC85433D30C389E200F0FF72 /* Shared/CaseCardContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09F51B34906487629D9BBC9 /* Shared/CaseCardContent.swift */; };
+		FC85433E30C389E200F0FF72 /* Shared/WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF191C964BA9AF22E6C4AD15 /* Shared/WidgetSnapshot.swift */; };
+		FC85433F30C389E200F0FF72 /* USCISTracker/Resources/en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = 6791A850A1609F8F752FA742 /* USCISTracker/Resources/en.lproj */; };
+		FC85434030C389E200F0FF72 /* USCISTracker/Resources/zh-Hans.lproj in Resources */ = {isa = PBXBuildFile; fileRef = CC9BAE3A9F1199CED5032D16 /* USCISTracker/Resources/zh-Hans.lproj */; };
+		FC85434730C38F3700F0FF72 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = FC85434630C38F3700F0FF72 /* AppIcon.icon */; };
+		FC85434830C38F3700F0FF72 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = FC85434630C38F3700F0FF72 /* AppIcon.icon */; };
+		FC85434930C38F3700F0FF72 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = FC85434630C38F3700F0FF72 /* AppIcon.icon */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		937A01D863611CD7A85B6FE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAD79F600E79F84B420BD567;
+			remoteInfo = CaseWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3C77D87331DA3348D7F7BA96 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D4FAAAFCC3C6961AB2B22D7E /* CaseWidgets.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00D41EC408B72FFA3898B617 /* Tests/UIInspection/InspectionBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UIInspection/InspectionBootstrap.swift; sourceTree = SOURCE_ROOT; };
+		05EA4FBE83236B268662EF61 /* USCISTracker/Domain/PortalFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/PortalFlow.swift; sourceTree = SOURCE_ROOT; };
+		08FBD8369805088A15E554FC /* USCISTracker/Features/SnapshotLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/SnapshotLabel.swift; sourceTree = SOURCE_ROOT; };
+		162010B51A9EC1ADF550979E /* USCISTracker/Domain/CaseOrdering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/CaseOrdering.swift; sourceTree = SOURCE_ROOT; };
+		1678981B38D96F048A19F4A3 /* USCISTracker/Domain/CasePresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/CasePresentation.swift; sourceTree = SOURCE_ROOT; };
+		16AE2B98FC736DCB1232E9A8 /* USCISTracker/Infrastructure/PortalScripts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/PortalScripts.swift; sourceTree = SOURCE_ROOT; };
+		20C83AB8693E118B6D104654 /* USCISTracker/Features/CaseComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/CaseComponents.swift; sourceTree = SOURCE_ROOT; };
+		38A007151ABE87CC01A5B6E9 /* USCISTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = USCISTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F0D2B073F8DE6659618841D /* USCISTracker/Features/Cases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/Cases.swift; sourceTree = SOURCE_ROOT; };
+		3F89084AAE3F5DD12FB3A1A9 /* USCISTracker/Features/BulletinVerification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/BulletinVerification.swift; sourceTree = SOURCE_ROOT; };
+		3FDF89AF72AF8BE03026AFD4 /* USCISTracker/Features/Root.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/Root.swift; sourceTree = SOURCE_ROOT; };
+		4203E05F273095B9FFA87450 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/OfficialBulletinRepository.swift; sourceTree = SOURCE_ROOT; };
+		48EF5DF52A0C49C3B47217AA /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/OfficialSessionCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		497EE5C51586EA02CD32F22E /* USCISTracker/Features/Priority.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/Priority.swift; sourceTree = SOURCE_ROOT; };
+		54C5981035224A05D382F4F0 /* USCISTracker/Infrastructure/BulletinRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/BulletinRepository.swift; sourceTree = SOURCE_ROOT; };
+		5A5CA35343EA8DF2973334F9 /* USCISTracker/Domain/OfficialBulletinParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/OfficialBulletinParser.swift; sourceTree = SOURCE_ROOT; };
+		5C4B4C0C17D5C0DDE7A2717F /* USCISTracker/Infrastructure/HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/HTTPClient.swift; sourceTree = SOURCE_ROOT; };
+		64A0BD1942DD5D81BD1EBF3D /* USCISTracker/Features/AccountSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/AccountSession.swift; sourceTree = SOURCE_ROOT; };
+		6791A850A1609F8F752FA742 /* USCISTracker/Resources/en.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; path = USCISTracker/Resources/en.lproj; sourceTree = SOURCE_ROOT; };
+		761848A9BCB429B53F4D55E4 /* USCISTracker/Domain/PriorityAssessment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/PriorityAssessment.swift; sourceTree = SOURCE_ROOT; };
+		77F3368D386C345A886A6364 /* USCISTracker/Features/Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/Profile.swift; sourceTree = SOURCE_ROOT; };
+		7F65F517C957B29B2B5782DD /* USCISTracker/Infrastructure/Stores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/Stores.swift; sourceTree = SOURCE_ROOT; };
+		81913B96F45412721025377E /* USCISTracker/Features/CaseDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/CaseDetail.swift; sourceTree = SOURCE_ROOT; };
+		9CE657E366FE082CBE176839 /* USCISTracker/Domain/USCISCodebook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/USCISCodebook.swift; sourceTree = SOURCE_ROOT; };
+		9F5A2438E233AD00A195CFAD /* USCISTracker/App/USCISTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/App/USCISTrackerApp.swift; sourceTree = SOURCE_ROOT; };
+		A767D2E2C10BA9B88390A8B8 /* USCISUIInspection.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = USCISUIInspection.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0FB50A4C4D2B5927349C708 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/LiveBulletinRepository.swift; sourceTree = SOURCE_ROOT; };
+		B375F2BB1C8DF6479EAFF5A7 /* USCISTracker/Features/Bulletin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/Bulletin.swift; sourceTree = SOURCE_ROOT; };
+		C193621F488FA9ED17A57EC6 /* USCISTracker/Domain/Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/Models.swift; sourceTree = SOURCE_ROOT; };
+		C2DB8410C34FF3CA35C40F92 /* USCISTracker/Infrastructure/WidgetPublisher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/WidgetPublisher.swift; sourceTree = SOURCE_ROOT; };
+		CC9BAE3A9F1199CED5032D16 /* USCISTracker/Resources/zh-Hans.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "USCISTracker/Resources/zh-Hans.lproj"; sourceTree = SOURCE_ROOT; };
+		D0853F11FE01EAE563756943 /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Infrastructure/BulletinWebCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		D1FC3980C62A8D20F6C0FFF0 /* CaseWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = CaseWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E09F51B34906487629D9BBC9 /* Shared/CaseCardContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/CaseCardContent.swift; sourceTree = SOURCE_ROOT; };
+		E6EED001DE0998C836D4272A /* USCISTracker/Features/Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/Settings.swift; sourceTree = SOURCE_ROOT; };
+		EB22F36B07EA18E7AFCB250A /* USCISTracker/Features/DesignComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Features/DesignComponents.swift; sourceTree = SOURCE_ROOT; };
+		FC85434630C38F3700F0FF72 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		FCFC0A8A07065AEF3536D947 /* USCISTracker/Domain/CaseWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = USCISTracker/Domain/CaseWorkspace.swift; sourceTree = SOURCE_ROOT; };
+		FD6144AD84012F0B672D2171 /* WidgetExtension/CaseWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetExtension/CaseWidgets.swift; sourceTree = SOURCE_ROOT; };
+		FF191C964BA9AF22E6C4AD15 /* Shared/WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/WidgetSnapshot.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		64292B1C2B2E13EAD8788FC8 = {
+			isa = PBXGroup;
+			children = (
+				9A9EF54833B45752B2579676 /* WidgetKit Extension */,
+				A96AFAA6311648C72CF0247D /* UI Inspection (Simulator only) */,
+				9F5A2438E233AD00A195CFAD /* USCISTracker/App/USCISTrackerApp.swift */,
+				162010B51A9EC1ADF550979E /* USCISTracker/Domain/CaseOrdering.swift */,
+				1678981B38D96F048A19F4A3 /* USCISTracker/Domain/CasePresentation.swift */,
+				FC85434630C38F3700F0FF72 /* AppIcon.icon */,
+				FCFC0A8A07065AEF3536D947 /* USCISTracker/Domain/CaseWorkspace.swift */,
+				C193621F488FA9ED17A57EC6 /* USCISTracker/Domain/Models.swift */,
+				5A5CA35343EA8DF2973334F9 /* USCISTracker/Domain/OfficialBulletinParser.swift */,
+				05EA4FBE83236B268662EF61 /* USCISTracker/Domain/PortalFlow.swift */,
+				761848A9BCB429B53F4D55E4 /* USCISTracker/Domain/PriorityAssessment.swift */,
+				9CE657E366FE082CBE176839 /* USCISTracker/Domain/USCISCodebook.swift */,
+				64A0BD1942DD5D81BD1EBF3D /* USCISTracker/Features/AccountSession.swift */,
+				B375F2BB1C8DF6479EAFF5A7 /* USCISTracker/Features/Bulletin.swift */,
+				3F89084AAE3F5DD12FB3A1A9 /* USCISTracker/Features/BulletinVerification.swift */,
+				20C83AB8693E118B6D104654 /* USCISTracker/Features/CaseComponents.swift */,
+				81913B96F45412721025377E /* USCISTracker/Features/CaseDetail.swift */,
+				3F0D2B073F8DE6659618841D /* USCISTracker/Features/Cases.swift */,
+				EB22F36B07EA18E7AFCB250A /* USCISTracker/Features/DesignComponents.swift */,
+				497EE5C51586EA02CD32F22E /* USCISTracker/Features/Priority.swift */,
+				77F3368D386C345A886A6364 /* USCISTracker/Features/Profile.swift */,
+				3FDF89AF72AF8BE03026AFD4 /* USCISTracker/Features/Root.swift */,
+				E6EED001DE0998C836D4272A /* USCISTracker/Features/Settings.swift */,
+				08FBD8369805088A15E554FC /* USCISTracker/Features/SnapshotLabel.swift */,
+				54C5981035224A05D382F4F0 /* USCISTracker/Infrastructure/BulletinRepository.swift */,
+				D0853F11FE01EAE563756943 /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift */,
+				5C4B4C0C17D5C0DDE7A2717F /* USCISTracker/Infrastructure/HTTPClient.swift */,
+				B0FB50A4C4D2B5927349C708 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift */,
+				4203E05F273095B9FFA87450 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift */,
+				48EF5DF52A0C49C3B47217AA /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift */,
+				16AE2B98FC736DCB1232E9A8 /* USCISTracker/Infrastructure/PortalScripts.swift */,
+				7F65F517C957B29B2B5782DD /* USCISTracker/Infrastructure/Stores.swift */,
+				C2DB8410C34FF3CA35C40F92 /* USCISTracker/Infrastructure/WidgetPublisher.swift */,
+				6791A850A1609F8F752FA742 /* USCISTracker/Resources/en.lproj */,
+				CC9BAE3A9F1199CED5032D16 /* USCISTracker/Resources/zh-Hans.lproj */,
+				E09F51B34906487629D9BBC9 /* Shared/CaseCardContent.swift */,
+				FF191C964BA9AF22E6C4AD15 /* Shared/WidgetSnapshot.swift */,
+				38A007151ABE87CC01A5B6E9 /* USCISTracker.app */,
+				FC85434130C389E200F0FF72 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9A9EF54833B45752B2579676 /* WidgetKit Extension */ = {
+			isa = PBXGroup;
+			children = (
+				FD6144AD84012F0B672D2171 /* WidgetExtension/CaseWidgets.swift */,
+				D1FC3980C62A8D20F6C0FFF0 /* CaseWidgets.appex */,
+			);
+			name = "WidgetKit Extension";
+			sourceTree = "<group>";
+		};
+		A96AFAA6311648C72CF0247D /* UI Inspection (Simulator only) */ = {
+			isa = PBXGroup;
+			children = (
+				00D41EC408B72FFA3898B617 /* Tests/UIInspection/InspectionBootstrap.swift */,
+			);
+			name = "UI Inspection (Simulator only)";
+			sourceTree = "<group>";
+		};
+		FC85434130C389E200F0FF72 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A767D2E2C10BA9B88390A8B8 /* USCISUIInspection.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* USCISTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5FB66943637FEB59E5652D81 /* Build configuration list for PBXNativeTarget "USCISTracker" */;
+			buildPhases = (
+				BCE16DD0260827ECF338C787 /* Sources */,
+				0189424A5A60FED329FA868E /* Resources */,
+				3C77D87331DA3348D7F7BA96 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A9181351A1FEE60D4A78323F /* PBXTargetDependency */,
+			);
+			name = USCISTracker;
+			productName = USCISTracker;
+			productReference = 38A007151ABE87CC01A5B6E9 /* USCISTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5E0F59D31E3A39323892E860 /* USCISUIInspection */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ADF4D66ADBC2D78B7B6129A7 /* Build configuration list for PBXNativeTarget "USCISUIInspection" */;
+			buildPhases = (
+				90F161FF4E671223AFB801EE /* Sources */,
+				D66976E46277E6D8D3787ED5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = USCISUIInspection;
+			productName = USCISUIInspection;
+			productReference = A767D2E2C10BA9B88390A8B8 /* USCISUIInspection.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAD79F600E79F84B420BD567 /* CaseWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7475E6A6368E532E2681E781 /* Build configuration list for PBXNativeTarget "CaseWidgets" */;
+			buildPhases = (
+				82CE34952E166218838BE670 /* Sources */,
+				2093904A82FF706A79646301 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CaseWidgets;
+			productName = CaseWidgets;
+			productReference = D1FC3980C62A8D20F6C0FFF0 /* CaseWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 5FB66943637FEB59E5652D81 /* Build configuration list for PBXNativeTarget "USCISTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = 64292B1C2B2E13EAD8788FC8;
+			productRefGroup = FC85434130C389E200F0FF72 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* USCISTracker */,
+				5E0F59D31E3A39323892E860 /* USCISUIInspection */,
+				FAD79F600E79F84B420BD567 /* CaseWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC85431D30C389E200F0FF72 /* USCISTracker/Resources/en.lproj in Resources */,
+				FC85431E30C389E200F0FF72 /* USCISTracker/Resources/zh-Hans.lproj in Resources */,
+				FC85434930C38F3700F0FF72 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2093904A82FF706A79646301 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EC047756E38F20220A13B68 /* USCISTracker/Resources/en.lproj in Resources */,
+				4019FF63EF4666FF11E4ACAF /* USCISTracker/Resources/zh-Hans.lproj in Resources */,
+				FC85434730C38F3700F0FF72 /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D66976E46277E6D8D3787ED5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC85433F30C389E200F0FF72 /* USCISTracker/Resources/en.lproj in Resources */,
+				FC85434830C38F3700F0FF72 /* AppIcon.icon in Resources */,
+				FC85434030C389E200F0FF72 /* USCISTracker/Resources/zh-Hans.lproj in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		82CE34952E166218838BE670 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				472B15C2B5B5F6A1243D0D2F /* WidgetExtension/CaseWidgets.swift in Sources */,
+				1088B45BF279627BE1815A6B /* Shared/CaseCardContent.swift in Sources */,
+				1DB39BAD5A84D78E3246781A /* Shared/WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		90F161FF4E671223AFB801EE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC85431F30C389E200F0FF72 /* USCISTracker/App/USCISTrackerApp.swift in Sources */,
+				FC85432030C389E200F0FF72 /* USCISTracker/Domain/CaseOrdering.swift in Sources */,
+				FC85432130C389E200F0FF72 /* USCISTracker/Domain/CasePresentation.swift in Sources */,
+				FC85432230C389E200F0FF72 /* USCISTracker/Domain/CaseWorkspace.swift in Sources */,
+				FC85432330C389E200F0FF72 /* USCISTracker/Domain/Models.swift in Sources */,
+				FC85432430C389E200F0FF72 /* USCISTracker/Domain/OfficialBulletinParser.swift in Sources */,
+				FC85432530C389E200F0FF72 /* USCISTracker/Domain/PortalFlow.swift in Sources */,
+				FC85432630C389E200F0FF72 /* USCISTracker/Domain/PriorityAssessment.swift in Sources */,
+				FC85432730C389E200F0FF72 /* USCISTracker/Domain/USCISCodebook.swift in Sources */,
+				FC85432830C389E200F0FF72 /* USCISTracker/Features/AccountSession.swift in Sources */,
+				FC85432930C389E200F0FF72 /* USCISTracker/Features/Bulletin.swift in Sources */,
+				FC85432A30C389E200F0FF72 /* USCISTracker/Features/BulletinVerification.swift in Sources */,
+				FC85432B30C389E200F0FF72 /* USCISTracker/Features/CaseComponents.swift in Sources */,
+				FC85432C30C389E200F0FF72 /* USCISTracker/Features/CaseDetail.swift in Sources */,
+				FC85432D30C389E200F0FF72 /* USCISTracker/Features/Cases.swift in Sources */,
+				FC85432E30C389E200F0FF72 /* USCISTracker/Features/DesignComponents.swift in Sources */,
+				FC85432F30C389E200F0FF72 /* USCISTracker/Features/Priority.swift in Sources */,
+				FC85433030C389E200F0FF72 /* USCISTracker/Features/Profile.swift in Sources */,
+				FC85433130C389E200F0FF72 /* USCISTracker/Features/Root.swift in Sources */,
+				FC85433230C389E200F0FF72 /* USCISTracker/Features/Settings.swift in Sources */,
+				FC85433330C389E200F0FF72 /* USCISTracker/Features/SnapshotLabel.swift in Sources */,
+				FC85433430C389E200F0FF72 /* USCISTracker/Infrastructure/BulletinRepository.swift in Sources */,
+				FC85433530C389E200F0FF72 /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift in Sources */,
+				FC85433630C389E200F0FF72 /* USCISTracker/Infrastructure/HTTPClient.swift in Sources */,
+				FC85433730C389E200F0FF72 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift in Sources */,
+				FC85433830C389E200F0FF72 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift in Sources */,
+				FC85433930C389E200F0FF72 /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift in Sources */,
+				FC85433A30C389E200F0FF72 /* USCISTracker/Infrastructure/PortalScripts.swift in Sources */,
+				FC85433B30C389E200F0FF72 /* USCISTracker/Infrastructure/Stores.swift in Sources */,
+				FC85433C30C389E200F0FF72 /* USCISTracker/Infrastructure/WidgetPublisher.swift in Sources */,
+				FC85433D30C389E200F0FF72 /* Shared/CaseCardContent.swift in Sources */,
+				FC85433E30C389E200F0FF72 /* Shared/WidgetSnapshot.swift in Sources */,
+				7EB4B07948DB1C36482183C9 /* Tests/UIInspection/InspectionBootstrap.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8428E7D52CA88785C06824C5 /* USCISTracker/App/USCISTrackerApp.swift in Sources */,
+				2140FFAE3E52BF0BD2494351 /* USCISTracker/Domain/CaseOrdering.swift in Sources */,
+				7D6931C6D055DC18D74ECA3F /* USCISTracker/Domain/CasePresentation.swift in Sources */,
+				CD51B2F21A4FF748988A94B0 /* USCISTracker/Domain/CaseWorkspace.swift in Sources */,
+				534ADFBB67BC27E398BD42BE /* USCISTracker/Domain/Models.swift in Sources */,
+				621911355571934D1A381CEF /* USCISTracker/Domain/OfficialBulletinParser.swift in Sources */,
+				0446BA4925D7E8C514FE64A0 /* USCISTracker/Domain/PortalFlow.swift in Sources */,
+				D9A851EA6FA361BD538EC480 /* USCISTracker/Domain/PriorityAssessment.swift in Sources */,
+				A86AE2A08A10FD8BD0404166 /* USCISTracker/Domain/USCISCodebook.swift in Sources */,
+				7365500616BC3315C7028AA1 /* USCISTracker/Features/AccountSession.swift in Sources */,
+				6135C4AE4E44A2497504B4BB /* USCISTracker/Features/Bulletin.swift in Sources */,
+				A73D98C87736ACBAAD892FAF /* USCISTracker/Features/BulletinVerification.swift in Sources */,
+				DCE9E4481A4B41C269DD550E /* USCISTracker/Features/CaseComponents.swift in Sources */,
+				13E19307B59D9BE4EDBA8A89 /* USCISTracker/Features/CaseDetail.swift in Sources */,
+				2E40084B2E19DCB9D0712F88 /* USCISTracker/Features/Cases.swift in Sources */,
+				72B5E6459E7976492DA14E20 /* USCISTracker/Features/DesignComponents.swift in Sources */,
+				95656A6343DBEB8386BE404D /* USCISTracker/Features/Priority.swift in Sources */,
+				13A26A6FAE76A48AD34427D3 /* USCISTracker/Features/Profile.swift in Sources */,
+				BB83C181A922A6284E1C9FE5 /* USCISTracker/Features/Root.swift in Sources */,
+				3C521CD6EFD1FECE2D97EF9A /* USCISTracker/Features/Settings.swift in Sources */,
+				23B9EE64ACFE5BAE97F19C3C /* USCISTracker/Features/SnapshotLabel.swift in Sources */,
+				831AF687BFDC524A9B2744EA /* USCISTracker/Infrastructure/BulletinRepository.swift in Sources */,
+				5F08731B967E0C5294B13D7A /* USCISTracker/Infrastructure/BulletinWebCoordinator.swift in Sources */,
+				36DA21B0403A5F3E4A0E3272 /* USCISTracker/Infrastructure/HTTPClient.swift in Sources */,
+				DA00F0E430058B69D0F7CD26 /* USCISTracker/Infrastructure/LiveBulletinRepository.swift in Sources */,
+				E4A0138D59AEAA0B6071A738 /* USCISTracker/Infrastructure/OfficialBulletinRepository.swift in Sources */,
+				92A6FD80F59990FBAF1A606A /* USCISTracker/Infrastructure/OfficialSessionCoordinator.swift in Sources */,
+				F8B8CE569D6C7EE50520EC64 /* USCISTracker/Infrastructure/PortalScripts.swift in Sources */,
+				12E36B61B0687FADEE3A3D85 /* USCISTracker/Infrastructure/Stores.swift in Sources */,
+				D6D0BF444E325C608AEA9E19 /* USCISTracker/Infrastructure/WidgetPublisher.swift in Sources */,
+				E1793A65708F92A45B6095F0 /* Shared/CaseCardContent.swift in Sources */,
+				3DB074AA88309A6AD0D88500 /* Shared/WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A9181351A1FEE60D4A78323F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAD79F600E79F84B420BD567 /* CaseWidgets */;
+			targetProxy = 937A01D863611CD7A85B6FE9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		14FB60B4D26C7FBCCCB697A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "USCIS UI Inspection";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.uscistracker.uiinspection;
+				PRODUCT_NAME = USCISUIInspection;
+				SDKROOT = iphonesimulator;
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = UI_INSPECTION;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		261315CCA0B4FA0079C9F97E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/WidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WBZ6T2AKNS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Case Progress";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = app.uscistracker.native.widgets;
+				PRODUCT_NAME = CaseWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5D347E9C9E7CF37AD766A666 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/WidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WBZ6T2AKNS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Case Progress";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = app.uscistracker.native.widgets;
+				PRODUCT_NAME = CaseWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		777BFBA9A34FCBB7796C633B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "USCIS UI Inspection";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.uscistracker.uiinspection;
+				PRODUCT_NAME = USCISUIInspection;
+				SDKROOT = iphonesimulator;
+				SUPPORTED_PLATFORMS = iphonesimulator;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = UI_INSPECTION;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD604D99E75E45D38BC7AC8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = USCISTracker/USCISTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WBZ6T2AKNS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = USCISTracker/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = app.uscistracker.native;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D41F56CEA1AC933D25C57AEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CODE_SIGN_ENTITLEMENTS = USCISTracker/USCISTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WBZ6T2AKNS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = USCISTracker/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.4;
+				PRODUCT_BUNDLE_IDENTIFIER = app.uscistracker.native;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5FB66943637FEB59E5652D81 /* Build configuration list for PBXNativeTarget "USCISTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD604D99E75E45D38BC7AC8F /* Debug */,
+				D41F56CEA1AC933D25C57AEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7475E6A6368E532E2681E781 /* Build configuration list for PBXNativeTarget "CaseWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5D347E9C9E7CF37AD766A666 /* Debug */,
+				261315CCA0B4FA0079C9F97E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ADF4D66ADBC2D78B7B6129A7 /* Build configuration list for PBXNativeTarget "USCISUIInspection" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				777BFBA9A34FCBB7796C633B /* Debug */,
+				14FB60B4D26C7FBCCCB697A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}
